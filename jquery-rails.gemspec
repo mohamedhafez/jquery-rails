@@ -2,14 +2,13 @@
 require File.expand_path('../lib/jquery/rails/version', __FILE__)
 
 Gem::Specification.new do |s|
-  s.name        = "jquery-rails"
+  s.name        = "mohamedhafez-jquery-rails-lts"
   s.version     = Jquery::Rails::VERSION
   s.platform    = Gem::Platform::RUBY
-  s.authors     = ["André Arko"]
-  s.email       = ["andre@arko.net"]
-  s.homepage    = "https://github.com/rails/jquery-rails"
+  s.authors     = ["Mohamed Hafez"]
+  s.homepage    = "https://github.com/mohamedhafez/jquery-rails"
   s.summary     = "Use jQuery with Rails 4+"
-  s.description = "This gem provides jQuery and the jQuery-ujs driver for your Rails 4+ application."
+  s.description = "This gem comes from a fork of https://github.com/rails-lts/jquery-rails, the difference being that it will be kept up to date with the further upstream https://github.com/rails/jquery-rails"
   s.license     = "MIT"
 
   s.required_ruby_version = ">= 1.9.3"
